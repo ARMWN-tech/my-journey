@@ -1,0 +1,12 @@
+# Terminal drill
+- pwd: shows the folder I am in
+- ls: lists files and folders
+- cd: goes into a folder
+- mkdir: makes a new folder
+- touch: makes an empty file
+- echo: prints text
+- cat: shows the content of a file
+- cp: copies a file
+- mv: moves or renames a file
+- rm: deletes a file (no undo)
+- history: shows my previous commands
